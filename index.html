@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Học làm hoa cườm cùng Nguỵt</title>
+<meta name="description" content="Học làm hoa cườm handmade cho người mới bắt đầu. Học online qua video 350.000đ hoặc học trực tiếp 1:1 tại Quận 9, 400.000đ một buổi.">
+<meta name="theme-color" content="#e8f4ee">
+
+<!-- Chữ và ảnh hiện khi gửi link qua Zalo, Messenger -->
+<meta property="og:title" content="Học làm hoa cườm cùng Nguỵt">
+<meta property="og:description" content="Từ những hạt cườm nhỏ xíu, kết thành đóa hoa của riêng bạn. Học online hoặc 1:1 tại Quận 9.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tthaoyoko-wq.github.io/hoc-hoa-cuom/">
+<meta property="og:image" content="https://tthaoyoko-wq.github.io/hoc-hoa-cuom/anh/bia.jpg">
+<meta property="og:image:width" content="610">
+<meta property="og:image:height" content="900">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Phối màu tương sinh: xanh lá (Mộc) và xanh dương (Thủy) */
+  --bg:#f4f9f5;--paper:#ffffff;--blush:#e2f1e5;--sage:#e5f0f8;
+  --ink:#1c3533;--mute:#5b706d;--line:#d6e6de;
+  --rose:#1f6fa8;--rose-dk:#22693f;--leaf:#2f8a4f;
+  --zalo:#0068ff;
+  --radius:20px;
+  --gut:max(16px,env(safe-area-inset-left,0px));
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:84px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.2}
+h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(28px,7vw,42px);font-weight:700;color:var(--rose-dk);text-wrap:balance}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.band{padding:56px var(--gut)}
+.wrap{max-width:1080px;margin:0 auto}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rose)}
+.lead{color:var(--mute);margin-top:12px;max-width:58ch}
+.head{margin-bottom:28px}
+
+/* Nút */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,summary:focus-visible,.gal:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.btn-zalo{background:var(--zalo);color:#fff;box-shadow:0 6px 18px rgba(0,104,255,.25)}
+.btn-zalo:hover{box-shadow:0 8px 24px rgba(0,104,255,.35)}
+.btn-ghost{border-color:var(--leaf);color:var(--rose-dk);background:transparent}
+.btn svg{width:22px;height:22px;flex:none}
+
+/* Đầu trang */
+.hero{padding-top:28px;background:linear-gradient(160deg,#e3f1e6 0%,#e6f1f8 55%,var(--bg) 100%)}
+.hero .wrap{display:grid;gap:28px}
+.brand{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:20px;color:var(--rose)}
+.hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,9vw,58px);font-weight:700;line-height:1.12;margin-top:10px;text-wrap:balance}
+.hero h1 em{color:var(--leaf);font-style:italic}
+.hero .sub{font-size:17px;color:var(--mute);margin-top:16px;max-width:46ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.tags li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.tags b{color:var(--rose-dk)}
+.btns{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.hero-img{position:relative;border-radius:200px 200px var(--radius) var(--radius);overflow:hidden;aspect-ratio:4/5;max-height:70vh;box-shadow:0 20px 50px rgba(30,90,80,.18)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.zalo-note{font-size:14px;color:var(--mute);margin-top:10px}
+.zalo-note a{font-weight:700;color:var(--zalo);text-decoration:none}
+
+/* Lợi ích */
+.benefits{display:grid;gap:14px}
+.benefit{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.benefit .num{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--blush);color:var(--rose-dk);font-family:"Playfair Display",serif;font-weight:700;font-size:20px;margin-bottom:14px}
+.benefit p{color:var(--mute);margin-top:8px}
+
+/* Khóa học */
+.alt{background:var(--sage)}
+.courses{display:grid;gap:18px}
+.course{background:var(--paper);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.course .pic{aspect-ratio:16/10;overflow:hidden}
+.course .pic img{width:100%;height:100%;object-fit:cover}
+.course .body{padding:22px;display:flex;flex-direction:column;gap:14px;flex:1}
+.course .label{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px;align-self:flex-start}
+.c-on .label{background:#e3edff;color:#1c4fa3}
+.c-off .label{background:var(--blush);color:var(--rose-dk)}
+.price{font-family:"Playfair Display",serif;font-size:34px;font-weight:700;color:var(--rose-dk);line-height:1}
+.price small{font-family:"Be Vietnam Pro",sans-serif;font-size:15px;font-weight:500;color:var(--mute)}
+.fit{color:var(--mute)}
+.facts{margin:0;display:grid;gap:10px}
+.facts div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.facts dt{font-size:14px;color:var(--mute)}
+.facts dd{margin:0;font-weight:500}
+.highlight{background:var(--blush);border-radius:14px;padding:12px 14px;font-weight:500;color:var(--rose-dk)}
+.course .btn{margin-top:auto}
+
+/* Thành phẩm */
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin:0 calc(-1 * var(--gut));padding-left:var(--gut);padding-right:var(--gut);scroll-padding-left:var(--gut);scrollbar-width:thin}
+.gal figure{margin:0;flex:0 0 min(72%,280px);aspect-ratio:3/4;border-radius:var(--radius);overflow:hidden;scroll-snap-align:start;background:var(--blush)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.swipe{font-size:14px;color:var(--mute);margin-top:6px}
+
+/* Dành cho bạn */
+.for{display:grid;gap:24px;align-items:center}
+.for-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.for-img img{width:100%;height:100%;object-fit:cover}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-weight:500}
+.checks li::before{content:"✿";color:var(--leaf);font-size:20px;line-height:1.2}
+.for-end{margin-top:18px;color:var(--mute)}
+
+/* Hỏi đáp */
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) 24px;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:500;color:var(--rose);text-align:center}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 18px 18px;color:var(--mute)}
+.faq .ans p+p{margin-top:8px}
+.faq .ans b{color:var(--ink)}
+.pay{display:grid;gap:14px;margin-top:12px}
+.pay img{width:min(260px,100%);border-radius:16px;border:1px solid var(--line)}
+.pay .tip{background:var(--sage);border-radius:12px;padding:10px 14px;color:var(--ink);font-size:15px}
+
+/* Lời Nguỵt */
+.letter{background:var(--sage)}
+.faq .pay .tip{background:var(--blush)}
+.letter .banner{border-radius:var(--radius);overflow:hidden;margin-bottom:24px}
+.letter blockquote{margin:0;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(20px,5vw,26px);line-height:1.5;color:var(--ink);max-width:40ch}
+.letter blockquote p+p{margin-top:14px}
+.sign{margin-top:18px;font-weight:700;color:var(--rose-dk)}
+
+/* Đăng ký */
+.cta{text-align:center}
+.cta .lead{margin-inline:auto}
+.steps{list-style:none;padding:0;margin:28px auto;display:grid;gap:12px;max-width:560px;text-align:left;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--leaf);color:#fff;font-weight:700;font-size:18px}
+.cta .btn{width:100%;max-width:420px;min-height:58px;font-size:18px}
+.phone{margin-top:14px;font-size:15px;color:var(--mute)}
+.phone a{font-weight:700;color:var(--ink);text-decoration:none;font-size:18px}
+
+footer{padding:28px var(--gut);text-align:center;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+
+/* Thanh Zalo cố định trên điện thoại */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px var(--gut) max(10px,env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.bar .btn{width:100%}
+
+/* Máy tính bảng, máy tính */
+@media(min-width:720px){
+  .band{padding:80px max(5vw,var(--gut))}
+  .btns{flex-direction:row;flex-wrap:wrap}
+  .benefits{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .courses{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gal{margin:0;padding-left:0;padding-right:0;scroll-padding-left:0}
+  .gal figure{flex-basis:260px}
+}
+@media(min-width:960px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hero{padding-top:56px}
+  .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+  .for{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
+  .letter .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+  .letter .banner{margin:0}
+  .faq .wrap{max-width:820px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <div class="brand">Nguỵt Làm Cườm</div>
+      <h1>Từ những hạt cườm nhỏ xíu, kết thành <em>đóa hoa của riêng bạn</em></h1>
+      <p class="sub">Học online qua video quay sẵn, xem lại bao nhiêu lần cũng được. Hoặc học 1:1 trực tiếp với Nguỵt ở Quận 9. Bài học bắt đầu từ thao tác cơ bản nhất.</p>
+      <ul class="tags">
+        <li>Online <b>350.000đ</b></li>
+        <li>Trực tiếp 1:1 <b>400.000đ/buổi</b></li>
+        <li>Đăng ký bất cứ lúc nào</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-zalo js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 5 3.7 6.5L5 21l3.6-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3Z"/></svg>
+          Nhắn Zalo đăng ký
+        </a>
+        <a class="btn btn-ghost" href="#khoa-hoc">Xem 2 cách học</a>
+      </div>
+      <p class="zalo-note">Zalo Nguỵt: <a class="js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">0903.041.131</a></p>
+    </div>
+    <div class="hero-img">
+      <img src="anh/bia.jpg" alt="Bó hoa cườm màu vàng nhạt do Nguỵt làm" width="610" height="900" fetchpriority="high">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="loi-ich">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Vì sao học cùng Nguỵt</p>
+        <h2>Bắt đầu nhẹ nhàng, làm được thật</h2>
+      </div>
+      <div class="benefits">
+        <article class="benefit">
+          <div class="num">1</div>
+          <h3>Người mới vẫn làm được</h3>
+          <p>Bạn không cần biết gì trước. Nguỵt hướng dẫn từ thao tác cơ bản nhất: uốn từng cánh, kết từng chiếc lá. Chỉ cần một chút kiên nhẫn là đôi tay sẽ quen dần.</p>
+        </article>
+        <article class="benefit">
+          <div class="num">2</div>
+          <h3>Học theo nhịp của riêng bạn</h3>
+          <p>Không có ngày khai giảng, đăng ký xong là học được. Video online xem lại thoải mái, không phải chạy theo tiến độ của ai. Lớp trực tiếp thì hai bên hẹn giờ cho tiện.</p>
+        </article>
+        <article class="benefit">
+          <div class="num">3</div>
+          <h3>Có người đồng hành, kể cả sau khóa học</h3>
+          <p>Làm chưa đẹp thì gửi ảnh hoặc video cho Nguỵt xem và chỉnh. Trong nhóm học viên luôn có mẫu hoa mới để bạn học tiếp.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="khoa-hoc">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Hai cách học</p>
+        <h2>Chọn cách học hợp với bạn</h2>
+        <p class="lead">Cả hai đều dành cho người chưa từng làm hoa cườm.</p>
+      </div>
+      <div class="courses">
+        <article class="course c-on">
+          <div class="pic"><img src="anh/online.jpg" alt="Bó hoa cườm trắng ngà" loading="lazy" width="675" height="900"></div>
+          <div class="body">
+            <span class="label">Học online</span>
+            <div class="price">350.000đ <small>trọn khóa, đóng một lần</small></div>
+            <p class="fit">Hợp với bạn bận rộn, ở xa hoặc muốn tự sắp xếp thời gian.</p>
+            <dl class="facts">
+              <div><dt>Học ở đâu</dt><dd>Nhóm Facebook riêng cho học viên</dd></div>
+              <div><dt>Cách học</dt><dd>Video quay sẵn, dừng và xem lại thoải mái</dd></div>
+              <div><dt>Lịch học</dt><dd>Học bất cứ lúc nào, không giới hạn thời gian</dd></div>
+              <div><dt>Nguyên liệu</dt><dd>Tự chuẩn bị theo danh sách. Cần thì Nguỵt bán</dd></div>
+              <div><dt>Thêm</dt><dd>Được xem các mẫu hoa mới Nguỵt cập nhật trong nhóm</dd></div>
+            </dl>
+            <a class="btn btn-zalo js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">Đăng ký học online</a>
+          </div>
+        </article>
+        <article class="course c-off">
+          <div class="pic"><img src="anh/tulip.jpg" alt="Hoa tulip cườm trắng, thành phẩm sau một buổi học" loading="lazy" width="675" height="900"></div>
+          <div class="body">
+            <span class="label">Học trực tiếp 1:1</span>
+            <div class="price">400.000đ <small>một buổi</small></div>
+            <p class="fit">Hợp với bạn muốn có người ngồi cạnh, xem thao tác và chỉnh ngay.</p>
+            <dl class="facts">
+              <div><dt>Địa điểm</dt><dd>Khu vực Quận 9, TP. Hồ Chí Minh</dd></div>
+              <div><dt>Thời lượng</dt><dd>2,5 giờ, hoặc đến khi bạn làm xong một thành phẩm</dd></div>
+              <div><dt>Lịch học</dt><dd>Hai bên thỏa thuận giờ phù hợp</dd></div>
+              <div><dt>Nguyên liệu</dt><dd>Đã gồm trong học phí, mang thành phẩm về</dd></div>
+              <div><dt>Thêm</dt><dd>Hỗ trợ qua Zalo sau buổi học, được vào nhóm online để học mẫu mới</dd></div>
+              <div><dt>Học tiếp</dt><dd>Muốn học thêm mẫu khác thì mỗi buổi sau cũng 400.000đ</dd></div>
+            </dl>
+            <p class="highlight">Học xong một buổi, bạn có thể làm hoàn chỉnh một bông tulip như ảnh.</p>
+            <a class="btn btn-zalo js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">Hẹn lịch học trực tiếp</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="thanh-pham">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Thành phẩm</p>
+        <h2>Những đóa hoa của học viên</h2>
+        <p class="lead">Có bạn mới học lần đầu. Mỗi bông hoa là một lần đôi tay quen hơn.</p>
+      </div>
+      <div class="gal" tabindex="0" aria-label="Ảnh thành phẩm của học viên, vuốt ngang để xem thêm">
+        <figure><img src="anh/hv-1.jpg" alt="Bó hoa cườm nhiều màu hồng, tím, xanh" loading="lazy"></figure>
+        <figure><img src="anh/hv-2.jpg" alt="Hoa lan cườm màu tím nhạt" loading="lazy"></figure>
+        <figure><img src="anh/hv-3.jpg" alt="Kẹp tóc hoa cườm màu hồng" loading="lazy"></figure>
+        <figure><img src="anh/hv-4.jpg" alt="Hoa cườm hồng nhụy vàng" loading="lazy"></figure>
+        <figure><img src="anh/hv-5.jpg" alt="Hoa cúc cườm màu hồng" loading="lazy"></figure>
+        <figure><img src="anh/hv-6.jpg" alt="Hoa hồng cườm màu cam đào" loading="lazy"></figure>
+        <figure><img src="anh/hv-7.jpg" alt="Hoa cẩm tú cầu cườm màu xanh" loading="lazy"></figure>      </div>
+      <p class="swipe">Vuốt ngang để xem thêm →</p>
+    </div>
+  </section>
+
+  <section class="band alt" id="danh-cho-ban">
+    <div class="wrap for">
+      <div class="for-img"><img src="anh/hoa-cuoi.jpg" alt="Bó hoa cưới cườm trắng cầm trên tay cô dâu" loading="lazy" width="506" height="900"></div>
+      <div>
+        <div class="head">
+          <p class="eyebrow">Dành cho ai</p>
+          <h2>Khóa học dành cho bạn nếu…</h2>
+        </div>
+        <ul class="checks">
+          <li>Bạn đang tìm một sở thích mới cho những lúc rảnh</li>
+          <li>Bạn muốn tự tay làm bó hoa tặng người thương, hoặc hoa cưới cho chính mình</li>
+          <li>Bạn muốn trang trí góc nhỏ trong nhà bằng hoa bền đẹp</li>
+          <li>Bạn ấp ủ ý định làm hoa cườm để kinh doanh</li>
+        </ul>
+        <p class="for-end">Dù lý do là gì, Nguỵt rất vui được đồng hành cùng bạn.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band faq" id="hoi-dap">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Hỏi đáp</p>
+        <h2>Bạn còn băn khoăn?</h2>
+      </div>
+      <details>
+        <summary>Mình vụng tay lắm, chưa làm bao giờ, có học được không?</summary>
+        <div class="ans"><p>Được. Bài học đi từ thao tác cơ bản, không cần kinh nghiệm. Vài bông đầu có thể chưa hoàn hảo, nhưng làm vài lần là tay quen ngay.</p></div>
+      </details>
+      <details>
+        <summary>Học online một mình, làm sai thì ai sửa?</summary>
+        <div class="ans"><p>Bạn gửi ảnh hoặc video thành phẩm, Nguỵt xem rồi chỉ chỗ cần chỉnh.</p></div>
+      </details>
+      <details>
+        <summary>Học phí đã gồm nguyên liệu chưa?</summary>
+        <div class="ans">
+          <p><b>Học online:</b> chưa gồm. Bạn tự chuẩn bị theo danh sách, cần thì Nguỵt bán cườm và nguyên liệu.</p>
+          <p><b>Học trực tiếp:</b> đã gồm nguyên liệu, và bạn được mang thành phẩm về.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Học trực tiếp một buổi kéo dài bao lâu?</summary>
+        <div class="ans"><p>Khoảng 2,5 giờ, hoặc đến khi bạn làm xong một thành phẩm. Muốn học thêm mẫu khác thì đăng ký buổi tiếp theo, mỗi buổi 400.000đ.</p></div>
+      </details>
+      <details>
+        <summary>Mình bận, không theo được lịch cố định.</summary>
+        <div class="ans"><p>Khóa online không có lịch, xem lúc nào cũng được và không giới hạn thời gian truy cập. Lớp trực tiếp thì hai bên hẹn giờ.</p></div>
+      </details>
+      <details>
+        <summary>Khi nào khai giảng?</summary>
+        <div class="ans"><p>Không có ngày khai giảng cố định. Đóng học phí xong là bạn học online được ngay.</p></div>
+      </details>
+      <details>
+        <summary>Học trực tiếp xong có được học thêm mẫu mới không?</summary>
+        <div class="ans"><p>Có. Bạn được thêm vào nhóm học online để học tiếp các mẫu Nguỵt cập nhật.</p></div>
+      </details>
+      <details>
+        <summary>Muốn mua thêm nguyên liệu thì mua ở đâu?</summary>
+        <div class="ans"><p>Nhắn Zalo cho Nguỵt để mua cườm và các nguyên liệu cần thiết.</p></div>
+      </details>
+      <details>
+        <summary>Đóng học phí thế nào?</summary>
+        <div class="ans">
+          <p><b>Ngân hàng:</b> Vietcombank, Trụ sở CN Đông Sài Gòn</p>
+          <p><b>Số tài khoản:</b> 0531002525778</p>
+          <p><b>Chủ tài khoản:</b> NGUYEN THI MINH NGUYET</p>
+          <div class="pay">
+            <p class="tip">Bạn nhắn Zalo cho Nguỵt trước để chọn khóa và hẹn lịch, rồi hẵng chuyển khoản nhé.</p>
+            <img src="anh/qr.png" alt="Mã QR chuyển khoản Vietcombank, NGUYEN THI MINH NGUYET, số tài khoản 0531002525778" loading="lazy" width="383" height="587">
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="band letter" id="loi-nguyt">
+    <div class="wrap">
+      <div class="banner"><img src="anh/banner.jpg" alt="Hoa cườm của Nguỵt cùng dòng chữ Học làm hoa cườm cùng Nguỵt" loading="lazy" width="1400" height="519"></div>
+      <div>
+        <p class="eyebrow">Đôi lời từ Nguỵt</p>
+        <blockquote>
+          <p>Có thể những sản phẩm đầu tiên chưa thật hoàn hảo, nhưng mỗi bông hoa đều mang dấu ấn của chính người làm ra nó.</p>
+          <p>Nguỵt không chỉ muốn dạy bạn làm một bông hoa. Nguỵt muốn cùng bạn khám phá xem đôi tay mình có thể tạo nên bao nhiêu điều xinh đẹp.</p>
+        </blockquote>
+        <p class="sign">Nguỵt</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cta" id="dang-ky">
+    <div class="wrap">
+      <p class="eyebrow">Đăng ký</p>
+      <h2>Bắt đầu đóa hoa đầu tiên của bạn ngay hôm nay</h2>
+      <p class="lead">Chỉ ba bước, không cần chờ khai giảng.</p>
+      <ol class="steps">
+        <li><span>Nhắn Zalo cho Nguỵt, cho biết bạn muốn học online hay trực tiếp</span></li>
+        <li><span>Chuyển khoản học phí</span></li>
+        <li><span>Học online: được thêm vào nhóm và học ngay. Học trực tiếp: hẹn lịch với Nguỵt</span></li>
+      </ol>
+      <a class="btn btn-zalo js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 5 3.7 6.5L5 21l3.6-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3Z"/></svg>
+        Nhắn Zalo cho Nguỵt
+      </a>
+      <p class="phone">Zalo: <a class="js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">0903.041.131</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>© Nguỵt Làm Cườm · Học làm hoa cườm handmade · Quận 9, TP. Hồ Chí Minh</footer>
+
+<div class="bar">
+  <a class="btn btn-zalo js-zalo" href="https://zalo.me/0903041131" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 5 3.7 6.5L5 21l3.6-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3Z"/></svg>
+    Nhắn Zalo 0903.041.131
+  </a>
+</div>
+
+</body>
+</html>
